@@ -1,4 +1,4 @@
-# Configuração de Ambiente e Primeiro Programa
+# ⚙️ Configuração de Ambiente e Primeiro Programa
 
 ## 🛠️ Configuração do VS Code
 Para desenvolver em Go no VS Code, é necessário instalar a extensão oficial e as ferramentas auxiliares.
